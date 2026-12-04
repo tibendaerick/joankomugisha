@@ -3,7 +3,7 @@ const $ = s => document.querySelector(s);
 let lang = 'en';
 
 /* Contact */
-$('#wa').href = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Hello Hon. Komugisha Joan, I found your website.')}`;
+$('#wa').href = `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent('Hello Hon. Komugisha Joan, I have found you through your website.')}`;
 $('#c-email').innerHTML = `Email: <a href="mailto:${SITE.email}">${SITE.email}</a>`;
 $('#c-addr').textContent = `Address: ${SITE.address}`;
 $('#social').innerHTML = Object.entries(SITE.social).filter(([, u]) => u)
