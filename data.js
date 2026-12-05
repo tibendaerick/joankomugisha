@@ -39,21 +39,23 @@ const GALLERY = [
   { src: "images/gallery-08.jpg", cap: "MDD" },
   { src: "images/gallery-09.jpg", cap: "Construction Field Visit" },
   { src: "images/gallery-10.jpg", cap: "SVG charity Day with Tukazane Ghetto Structure" },
+  { src: "images/gallery-13.jpg", cap: "World AIDS Day" },
   { src: "images/gallery-12.jpg", cap: "RIP Joseph Mayanja | Chameleon" },
   { src: "images/gallery-11.jpg", cap: "Hon. Komugisha Joan" },
 ];
 
 // Videos: paste a YouTube link (watch?v=...). Leave empty to show placeholders.
 const VIDEOS = [
-  { title: "YouTube Video coming soon", url: "" },
-  { title: "YouTube Video coming soon", url: "" },
-  { title: "Youtube Video coming soon", url: "" }
+  { title: "Hon Joan Komugisha with MK African TV", url: "https://youtu.be/TAoyeAm2iog?si=-gdYufxvs55dAsIA" },
+  { title: "Salt Media hosts Hon. Joan Komugisha", url: "https://youtu.be/rlXa8JAHrZo?si=Gu4aljA2N4rRouiX" },
+  { title: "Joan Komugisha: Home Coming Season 1", url: "https://youtu.be/SWk0bnotQNg?si=2-wOPsKnD-O6MUQo" }
 ];
 
 // News: newest first. SAMPLE items, replace with real ones.
 const NEWS = [
+  { date: "2026-12-19", title: "Unity Cup: Tukazane Ghetto Structure vs Mubende Police F.C ", body: "Don't miss the friendly cup tie between the football talent in Mubende Ghetto & the Police Team at Kasenyi Playground on 19th December 2026. I'll be there as well." },
   { date: "2026-12-03", title: "SVG Charity Day: SVG Company LTD Charity in Tukazane Ghetto Structure", body: "SVG gave back to the community by supporting the single mothers and women in Tukazane Ghetto Structure - Mubende. Honoured the event and special thanks to SVG Uganda Ltd." },
-  { date: "2026-12-02", title: "Rest In Peace: Joseph Mayanja | Chameleon ", body: "With deep sorrows, I mourn a music legend. Condolences to the Mayanja family. May his soul rest in peace." },
+  { date: "2026-12-02", title: "Rest In Peace: Joseph Mayanja | Chameleon ", body: "With deep sorrows, I mourn a music legend, friend and brother. Condolences to the Mayanja family & country at large. May his soul rest in peace. Mukama Abagummye" },
   { date: "2026-12-01", title: "Worlds AIDs Day: Message from Hon. Joan Komugisha", body: "To the ghetto youth, beloved Neekolera Jange - streets of Mubende Town; Let us protect our lives. Abstain, be faithful, use protection, go for testing, take medicine. Your life matters, Your future matters. together we can end AIDS." },
   { date: "2026-11-20", title: "Guest of Honour: Motherland African Youths Foundation (MAYFO)", body: "Giving every girl child a chance for education, keeping her in school, protecting her from early marriage and pregnancy. Grand Global Hotel, Kampala." },
   { date: "2026-11-15", title: "Ghetto structure: Tukazane Ghetto Structure - Mubende", body: "Moblize ghetto communities across Mubende Municipality to engage in government programmes e.g PDM, Emyooga. Reduce unempolyment in ghettos through skilling programmes." },
